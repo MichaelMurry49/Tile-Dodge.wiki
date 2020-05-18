@@ -27,7 +27,7 @@
  - Coins should randomly be generated across the map
  - There should be a maximum amount of coins on the map at a time
 
-Bonus:
+# Bonus:
 
 # 6) High Scores
  - There should be a list of high scores
